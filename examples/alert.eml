@@ -1,0 +1,7 @@
+From: alarms@example.invalid
+To: incident-desk@example.invalid
+Subject: [investigate] Why did total production energy in kWh fall?
+Content-Type: text/plain; charset=utf-8
+
+Please investigate the change in weekly generation across our solar fleet.
+Identify any localized losses and check for competing explanations.

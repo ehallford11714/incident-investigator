@@ -1,0 +1,2 @@
+Falling generation, meter data, reduced power and energy in kWh
+Locate the first drop by plant. Compare production samples with gateway packet counts and sunlight. A reduction in accepted readings can make recorded generation fall without a physical outage. If sunlight and the export limit are stable, reconcile gateway rejection counts against missing measurements. Check deployment timing and another plant on the same version before assigning responsibility.

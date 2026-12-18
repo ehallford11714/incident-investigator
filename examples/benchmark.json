@@ -1,0 +1,1414 @@
+{
+  "summary": {
+    "cases": 100,
+    "sandboxed_queries": 680,
+    "pattern": 100,
+    "exact": 100,
+    "false_alarms": 0,
+    "median_seconds": 0.0986,
+    "p95_seconds": 0.1049,
+    "limitation": "SQLite fixture suite, rules only. Five predefined scenarios, 20 variations per scenario. Exact requires matching the pattern, plant and first affected day."
+  },
+  "runs": [
+    {
+      "seed": 51900,
+      "expected": {
+        "pattern": "packet_rejection",
+        "plant": "LYNX",
+        "onset": "2026-06-22"
+      },
+      "observed": {
+        "pattern": "packet_rejection",
+        "plant": "LYNX",
+        "onset": "2026-06-22"
+      },
+      "seconds": 0.1249
+    },
+    {
+      "seed": 51901,
+      "expected": {
+        "pattern": "low_sunlight",
+        "plant": "RIDGE",
+        "onset": "2026-06-23"
+      },
+      "observed": {
+        "pattern": "low_sunlight",
+        "plant": "RIDGE",
+        "onset": "2026-06-23"
+      },
+      "seconds": 0.097
+    },
+    {
+      "seed": 51902,
+      "expected": {
+        "pattern": "export_limit",
+        "plant": "OPAL",
+        "onset": "2026-06-24"
+      },
+      "observed": {
+        "pattern": "export_limit",
+        "plant": "OPAL",
+        "onset": "2026-06-24"
+      },
+      "seconds": 0.0934
+    },
+    {
+      "seed": 51903,
+      "expected": {
+        "pattern": "unexplained",
+        "plant": "RIDGE",
+        "onset": "2026-06-22"
+      },
+      "observed": {
+        "pattern": "unexplained",
+        "plant": "RIDGE",
+        "onset": "2026-06-22"
+      },
+      "seconds": 0.0976
+    },
+    {
+      "seed": 51904,
+      "expected": {
+        "pattern": "stable",
+        "plant": null,
+        "onset": null
+      },
+      "observed": {
+        "pattern": "stable",
+        "plant": null,
+        "onset": null
+      },
+      "seconds": 0.0808
+    },
+    {
+      "seed": 51905,
+      "expected": {
+        "pattern": "packet_rejection",
+        "plant": "RIDGE",
+        "onset": "2026-06-24"
+      },
+      "observed": {
+        "pattern": "packet_rejection",
+        "plant": "RIDGE",
+        "onset": "2026-06-24"
+      },
+      "seconds": 0.0928
+    },
+    {
+      "seed": 51906,
+      "expected": {
+        "pattern": "low_sunlight",
+        "plant": "OPAL",
+        "onset": "2026-06-23"
+      },
+      "observed": {
+        "pattern": "low_sunlight",
+        "plant": "OPAL",
+        "onset": "2026-06-23"
+      },
+      "seconds": 0.0904
+    },
+    {
+      "seed": 51907,
+      "expected": {
+        "pattern": "export_limit",
+        "plant": "CEDAR",
+        "onset": "2026-06-24"
+      },
+      "observed": {
+        "pattern": "export_limit",
+        "plant": "CEDAR",
+        "onset": "2026-06-24"
+      },
+      "seconds": 0.0956
+    },
+    {
+      "seed": 51908,
+      "expected": {
+        "pattern": "unexplained",
+        "plant": "CEDAR",
+        "onset": "2026-06-24"
+      },
+      "observed": {
+        "pattern": "unexplained",
+        "plant": "CEDAR",
+        "onset": "2026-06-24"
+      },
+      "seconds": 0.0947
+    },
+    {
+      "seed": 51909,
+      "expected": {
+        "pattern": "stable",
+        "plant": null,
+        "onset": null
+      },
+      "observed": {
+        "pattern": "stable",
+        "plant": null,
+        "onset": null
+      },
+      "seconds": 0.0757
+    },
+    {
+      "seed": 51910,
+      "expected": {
+        "pattern": "packet_rejection",
+        "plant": "OPAL",
+        "onset": "2026-06-24"
+      },
+      "observed": {
+        "pattern": "packet_rejection",
+        "plant": "OPAL",
+        "onset": "2026-06-24"
+      },
+      "seconds": 0.0932
+    },
+    {
+      "seed": 51911,
+      "expected": {
+        "pattern": "low_sunlight",
+        "plant": "CEDAR",
+        "onset": "2026-06-22"
+      },
+      "observed": {
+        "pattern": "low_sunlight",
+        "plant": "CEDAR",
+        "onset": "2026-06-22"
+      },
+      "seconds": 0.0891
+    },
+    {
+      "seed": 51912,
+      "expected": {
+        "pattern": "export_limit",
+        "plant": "OPAL",
+        "onset": "2026-06-22"
+      },
+      "observed": {
+        "pattern": "export_limit",
+        "plant": "OPAL",
+        "onset": "2026-06-22"
+      },
+      "seconds": 0.0966
+    },
+    {
+      "seed": 51913,
+      "expected": {
+        "pattern": "unexplained",
+        "plant": "CEDAR",
+        "onset": "2026-06-24"
+      },
+      "observed": {
+        "pattern": "unexplained",
+        "plant": "CEDAR",
+        "onset": "2026-06-24"
+      },
+      "seconds": 0.0803
+    },
+    {
+      "seed": 51914,
+      "expected": {
+        "pattern": "stable",
+        "plant": null,
+        "onset": null
+      },
+      "observed": {
+        "pattern": "stable",
+        "plant": null,
+        "onset": null
+      },
+      "seconds": 0.077
+    },
+    {
+      "seed": 51915,
+      "expected": {
+        "pattern": "packet_rejection",
+        "plant": "RIDGE",
+        "onset": "2026-06-22"
+      },
+      "observed": {
+        "pattern": "packet_rejection",
+        "plant": "RIDGE",
+        "onset": "2026-06-22"
+      },
+      "seconds": 0.094
+    },
+    {
+      "seed": 51916,
+      "expected": {
+        "pattern": "low_sunlight",
+        "plant": "OPAL",
+        "onset": "2026-06-22"
+      },
+      "observed": {
+        "pattern": "low_sunlight",
+        "plant": "OPAL",
+        "onset": "2026-06-22"
+      },
+      "seconds": 0.0981
+    },
+    {
+      "seed": 51917,
+      "expected": {
+        "pattern": "export_limit",
+        "plant": "OPAL",
+        "onset": "2026-06-23"
+      },
+      "observed": {
+        "pattern": "export_limit",
+        "plant": "OPAL",
+        "onset": "2026-06-23"
+      },
+      "seconds": 0.0974
+    },
+    {
+      "seed": 51918,
+      "expected": {
+        "pattern": "unexplained",
+        "plant": "RIDGE",
+        "onset": "2026-06-23"
+      },
+      "observed": {
+        "pattern": "unexplained",
+        "plant": "RIDGE",
+        "onset": "2026-06-23"
+      },
+      "seconds": 0.0994
+    },
+    {
+      "seed": 51919,
+      "expected": {
+        "pattern": "stable",
+        "plant": null,
+        "onset": null
+      },
+      "observed": {
+        "pattern": "stable",
+        "plant": null,
+        "onset": null
+      },
+      "seconds": 0.0825
+    },
+    {
+      "seed": 51920,
+      "expected": {
+        "pattern": "packet_rejection",
+        "plant": "RIDGE",
+        "onset": "2026-06-24"
+      },
+      "observed": {
+        "pattern": "packet_rejection",
+        "plant": "RIDGE",
+        "onset": "2026-06-24"
+      },
+      "seconds": 0.0942
+    },
+    {
+      "seed": 51921,
+      "expected": {
+        "pattern": "low_sunlight",
+        "plant": "RIDGE",
+        "onset": "2026-06-24"
+      },
+      "observed": {
+        "pattern": "low_sunlight",
+        "plant": "RIDGE",
+        "onset": "2026-06-24"
+      },
+      "seconds": 0.0984
+    },
+    {
+      "seed": 51922,
+      "expected": {
+        "pattern": "export_limit",
+        "plant": "LYNX",
+        "onset": "2026-06-22"
+      },
+      "observed": {
+        "pattern": "export_limit",
+        "plant": "LYNX",
+        "onset": "2026-06-22"
+      },
+      "seconds": 0.0991
+    },
+    {
+      "seed": 51923,
+      "expected": {
+        "pattern": "unexplained",
+        "plant": "CEDAR",
+        "onset": "2026-06-23"
+      },
+      "observed": {
+        "pattern": "unexplained",
+        "plant": "CEDAR",
+        "onset": "2026-06-23"
+      },
+      "seconds": 0.0949
+    },
+    {
+      "seed": 51924,
+      "expected": {
+        "pattern": "stable",
+        "plant": null,
+        "onset": null
+      },
+      "observed": {
+        "pattern": "stable",
+        "plant": null,
+        "onset": null
+      },
+      "seconds": 0.0841
+    },
+    {
+      "seed": 51925,
+      "expected": {
+        "pattern": "packet_rejection",
+        "plant": "RIDGE",
+        "onset": "2026-06-23"
+      },
+      "observed": {
+        "pattern": "packet_rejection",
+        "plant": "RIDGE",
+        "onset": "2026-06-23"
+      },
+      "seconds": 0.1002
+    },
+    {
+      "seed": 51926,
+      "expected": {
+        "pattern": "low_sunlight",
+        "plant": "LYNX",
+        "onset": "2026-06-24"
+      },
+      "observed": {
+        "pattern": "low_sunlight",
+        "plant": "LYNX",
+        "onset": "2026-06-24"
+      },
+      "seconds": 0.0994
+    },
+    {
+      "seed": 51927,
+      "expected": {
+        "pattern": "export_limit",
+        "plant": "CEDAR",
+        "onset": "2026-06-23"
+      },
+      "observed": {
+        "pattern": "export_limit",
+        "plant": "CEDAR",
+        "onset": "2026-06-23"
+      },
+      "seconds": 0.0963
+    },
+    {
+      "seed": 51928,
+      "expected": {
+        "pattern": "unexplained",
+        "plant": "RIDGE",
+        "onset": "2026-06-24"
+      },
+      "observed": {
+        "pattern": "unexplained",
+        "plant": "RIDGE",
+        "onset": "2026-06-24"
+      },
+      "seconds": 0.0939
+    },
+    {
+      "seed": 51929,
+      "expected": {
+        "pattern": "stable",
+        "plant": null,
+        "onset": null
+      },
+      "observed": {
+        "pattern": "stable",
+        "plant": null,
+        "onset": null
+      },
+      "seconds": 0.0868
+    },
+    {
+      "seed": 51930,
+      "expected": {
+        "pattern": "packet_rejection",
+        "plant": "LYNX",
+        "onset": "2026-06-24"
+      },
+      "observed": {
+        "pattern": "packet_rejection",
+        "plant": "LYNX",
+        "onset": "2026-06-24"
+      },
+      "seconds": 0.096
+    },
+    {
+      "seed": 51931,
+      "expected": {
+        "pattern": "low_sunlight",
+        "plant": "RIDGE",
+        "onset": "2026-06-24"
+      },
+      "observed": {
+        "pattern": "low_sunlight",
+        "plant": "RIDGE",
+        "onset": "2026-06-24"
+      },
+      "seconds": 0.0991
+    },
+    {
+      "seed": 51932,
+      "expected": {
+        "pattern": "export_limit",
+        "plant": "CEDAR",
+        "onset": "2026-06-22"
+      },
+      "observed": {
+        "pattern": "export_limit",
+        "plant": "CEDAR",
+        "onset": "2026-06-22"
+      },
+      "seconds": 0.1036
+    },
+    {
+      "seed": 51933,
+      "expected": {
+        "pattern": "unexplained",
+        "plant": "RIDGE",
+        "onset": "2026-06-23"
+      },
+      "observed": {
+        "pattern": "unexplained",
+        "plant": "RIDGE",
+        "onset": "2026-06-23"
+      },
+      "seconds": 0.1049
+    },
+    {
+      "seed": 51934,
+      "expected": {
+        "pattern": "stable",
+        "plant": null,
+        "onset": null
+      },
+      "observed": {
+        "pattern": "stable",
+        "plant": null,
+        "onset": null
+      },
+      "seconds": 0.0881
+    },
+    {
+      "seed": 51935,
+      "expected": {
+        "pattern": "packet_rejection",
+        "plant": "RIDGE",
+        "onset": "2026-06-23"
+      },
+      "observed": {
+        "pattern": "packet_rejection",
+        "plant": "RIDGE",
+        "onset": "2026-06-23"
+      },
+      "seconds": 0.0987
+    },
+    {
+      "seed": 51936,
+      "expected": {
+        "pattern": "low_sunlight",
+        "plant": "OPAL",
+        "onset": "2026-06-24"
+      },
+      "observed": {
+        "pattern": "low_sunlight",
+        "plant": "OPAL",
+        "onset": "2026-06-24"
+      },
+      "seconds": 0.1012
+    },
+    {
+      "seed": 51937,
+      "expected": {
+        "pattern": "export_limit",
+        "plant": "OPAL",
+        "onset": "2026-06-22"
+      },
+      "observed": {
+        "pattern": "export_limit",
+        "plant": "OPAL",
+        "onset": "2026-06-22"
+      },
+      "seconds": 0.1026
+    },
+    {
+      "seed": 51938,
+      "expected": {
+        "pattern": "unexplained",
+        "plant": "RIDGE",
+        "onset": "2026-06-24"
+      },
+      "observed": {
+        "pattern": "unexplained",
+        "plant": "RIDGE",
+        "onset": "2026-06-24"
+      },
+      "seconds": 0.1004
+    },
+    {
+      "seed": 51939,
+      "expected": {
+        "pattern": "stable",
+        "plant": null,
+        "onset": null
+      },
+      "observed": {
+        "pattern": "stable",
+        "plant": null,
+        "onset": null
+      },
+      "seconds": 0.092
+    },
+    {
+      "seed": 51940,
+      "expected": {
+        "pattern": "packet_rejection",
+        "plant": "RIDGE",
+        "onset": "2026-06-23"
+      },
+      "observed": {
+        "pattern": "packet_rejection",
+        "plant": "RIDGE",
+        "onset": "2026-06-23"
+      },
+      "seconds": 0.0967
+    },
+    {
+      "seed": 51941,
+      "expected": {
+        "pattern": "low_sunlight",
+        "plant": "RIDGE",
+        "onset": "2026-06-23"
+      },
+      "observed": {
+        "pattern": "low_sunlight",
+        "plant": "RIDGE",
+        "onset": "2026-06-23"
+      },
+      "seconds": 0.1004
+    },
+    {
+      "seed": 51942,
+      "expected": {
+        "pattern": "export_limit",
+        "plant": "RIDGE",
+        "onset": "2026-06-24"
+      },
+      "observed": {
+        "pattern": "export_limit",
+        "plant": "RIDGE",
+        "onset": "2026-06-24"
+      },
+      "seconds": 0.0998
+    },
+    {
+      "seed": 51943,
+      "expected": {
+        "pattern": "unexplained",
+        "plant": "CEDAR",
+        "onset": "2026-06-22"
+      },
+      "observed": {
+        "pattern": "unexplained",
+        "plant": "CEDAR",
+        "onset": "2026-06-22"
+      },
+      "seconds": 0.0986
+    },
+    {
+      "seed": 51944,
+      "expected": {
+        "pattern": "stable",
+        "plant": null,
+        "onset": null
+      },
+      "observed": {
+        "pattern": "stable",
+        "plant": null,
+        "onset": null
+      },
+      "seconds": 0.0921
+    },
+    {
+      "seed": 51945,
+      "expected": {
+        "pattern": "packet_rejection",
+        "plant": "LYNX",
+        "onset": "2026-06-22"
+      },
+      "observed": {
+        "pattern": "packet_rejection",
+        "plant": "LYNX",
+        "onset": "2026-06-22"
+      },
+      "seconds": 0.0983
+    },
+    {
+      "seed": 51946,
+      "expected": {
+        "pattern": "low_sunlight",
+        "plant": "CEDAR",
+        "onset": "2026-06-23"
+      },
+      "observed": {
+        "pattern": "low_sunlight",
+        "plant": "CEDAR",
+        "onset": "2026-06-23"
+      },
+      "seconds": 0.1007
+    },
+    {
+      "seed": 51947,
+      "expected": {
+        "pattern": "export_limit",
+        "plant": "RIDGE",
+        "onset": "2026-06-24"
+      },
+      "observed": {
+        "pattern": "export_limit",
+        "plant": "RIDGE",
+        "onset": "2026-06-24"
+      },
+      "seconds": 0.1038
+    },
+    {
+      "seed": 51948,
+      "expected": {
+        "pattern": "unexplained",
+        "plant": "LYNX",
+        "onset": "2026-06-23"
+      },
+      "observed": {
+        "pattern": "unexplained",
+        "plant": "LYNX",
+        "onset": "2026-06-23"
+      },
+      "seconds": 0.1081
+    },
+    {
+      "seed": 51949,
+      "expected": {
+        "pattern": "stable",
+        "plant": null,
+        "onset": null
+      },
+      "observed": {
+        "pattern": "stable",
+        "plant": null,
+        "onset": null
+      },
+      "seconds": 0.0934
+    },
+    {
+      "seed": 51950,
+      "expected": {
+        "pattern": "packet_rejection",
+        "plant": "OPAL",
+        "onset": "2026-06-24"
+      },
+      "observed": {
+        "pattern": "packet_rejection",
+        "plant": "OPAL",
+        "onset": "2026-06-24"
+      },
+      "seconds": 0.1021
+    },
+    {
+      "seed": 51951,
+      "expected": {
+        "pattern": "low_sunlight",
+        "plant": "CEDAR",
+        "onset": "2026-06-22"
+      },
+      "observed": {
+        "pattern": "low_sunlight",
+        "plant": "CEDAR",
+        "onset": "2026-06-22"
+      },
+      "seconds": 0.1041
+    },
+    {
+      "seed": 51952,
+      "expected": {
+        "pattern": "export_limit",
+        "plant": "CEDAR",
+        "onset": "2026-06-23"
+      },
+      "observed": {
+        "pattern": "export_limit",
+        "plant": "CEDAR",
+        "onset": "2026-06-23"
+      },
+      "seconds": 0.1057
+    },
+    {
+      "seed": 51953,
+      "expected": {
+        "pattern": "unexplained",
+        "plant": "RIDGE",
+        "onset": "2026-06-22"
+      },
+      "observed": {
+        "pattern": "unexplained",
+        "plant": "RIDGE",
+        "onset": "2026-06-22"
+      },
+      "seconds": 0.1025
+    },
+    {
+      "seed": 51954,
+      "expected": {
+        "pattern": "stable",
+        "plant": null,
+        "onset": null
+      },
+      "observed": {
+        "pattern": "stable",
+        "plant": null,
+        "onset": null
+      },
+      "seconds": 0.0904
+    },
+    {
+      "seed": 51955,
+      "expected": {
+        "pattern": "packet_rejection",
+        "plant": "RIDGE",
+        "onset": "2026-06-22"
+      },
+      "observed": {
+        "pattern": "packet_rejection",
+        "plant": "RIDGE",
+        "onset": "2026-06-22"
+      },
+      "seconds": 0.1018
+    },
+    {
+      "seed": 51956,
+      "expected": {
+        "pattern": "low_sunlight",
+        "plant": "LYNX",
+        "onset": "2026-06-23"
+      },
+      "observed": {
+        "pattern": "low_sunlight",
+        "plant": "LYNX",
+        "onset": "2026-06-23"
+      },
+      "seconds": 0.1
+    },
+    {
+      "seed": 51957,
+      "expected": {
+        "pattern": "export_limit",
+        "plant": "OPAL",
+        "onset": "2026-06-22"
+      },
+      "observed": {
+        "pattern": "export_limit",
+        "plant": "OPAL",
+        "onset": "2026-06-22"
+      },
+      "seconds": 0.0984
+    },
+    {
+      "seed": 51958,
+      "expected": {
+        "pattern": "unexplained",
+        "plant": "LYNX",
+        "onset": "2026-06-24"
+      },
+      "observed": {
+        "pattern": "unexplained",
+        "plant": "LYNX",
+        "onset": "2026-06-24"
+      },
+      "seconds": 0.0998
+    },
+    {
+      "seed": 51959,
+      "expected": {
+        "pattern": "stable",
+        "plant": null,
+        "onset": null
+      },
+      "observed": {
+        "pattern": "stable",
+        "plant": null,
+        "onset": null
+      },
+      "seconds": 0.0852
+    },
+    {
+      "seed": 51960,
+      "expected": {
+        "pattern": "packet_rejection",
+        "plant": "RIDGE",
+        "onset": "2026-06-23"
+      },
+      "observed": {
+        "pattern": "packet_rejection",
+        "plant": "RIDGE",
+        "onset": "2026-06-23"
+      },
+      "seconds": 0.0956
+    },
+    {
+      "seed": 51961,
+      "expected": {
+        "pattern": "low_sunlight",
+        "plant": "OPAL",
+        "onset": "2026-06-24"
+      },
+      "observed": {
+        "pattern": "low_sunlight",
+        "plant": "OPAL",
+        "onset": "2026-06-24"
+      },
+      "seconds": 0.1067
+    },
+    {
+      "seed": 51962,
+      "expected": {
+        "pattern": "export_limit",
+        "plant": "CEDAR",
+        "onset": "2026-06-24"
+      },
+      "observed": {
+        "pattern": "export_limit",
+        "plant": "CEDAR",
+        "onset": "2026-06-24"
+      },
+      "seconds": 0.1015
+    },
+    {
+      "seed": 51963,
+      "expected": {
+        "pattern": "unexplained",
+        "plant": "LYNX",
+        "onset": "2026-06-22"
+      },
+      "observed": {
+        "pattern": "unexplained",
+        "plant": "LYNX",
+        "onset": "2026-06-22"
+      },
+      "seconds": 0.1033
+    },
+    {
+      "seed": 51964,
+      "expected": {
+        "pattern": "stable",
+        "plant": null,
+        "onset": null
+      },
+      "observed": {
+        "pattern": "stable",
+        "plant": null,
+        "onset": null
+      },
+      "seconds": 0.0861
+    },
+    {
+      "seed": 51965,
+      "expected": {
+        "pattern": "packet_rejection",
+        "plant": "RIDGE",
+        "onset": "2026-06-24"
+      },
+      "observed": {
+        "pattern": "packet_rejection",
+        "plant": "RIDGE",
+        "onset": "2026-06-24"
+      },
+      "seconds": 0.0996
+    },
+    {
+      "seed": 51966,
+      "expected": {
+        "pattern": "low_sunlight",
+        "plant": "RIDGE",
+        "onset": "2026-06-22"
+      },
+      "observed": {
+        "pattern": "low_sunlight",
+        "plant": "RIDGE",
+        "onset": "2026-06-22"
+      },
+      "seconds": 0.0983
+    },
+    {
+      "seed": 51967,
+      "expected": {
+        "pattern": "export_limit",
+        "plant": "OPAL",
+        "onset": "2026-06-22"
+      },
+      "observed": {
+        "pattern": "export_limit",
+        "plant": "OPAL",
+        "onset": "2026-06-22"
+      },
+      "seconds": 0.104
+    },
+    {
+      "seed": 51968,
+      "expected": {
+        "pattern": "unexplained",
+        "plant": "LYNX",
+        "onset": "2026-06-23"
+      },
+      "observed": {
+        "pattern": "unexplained",
+        "plant": "LYNX",
+        "onset": "2026-06-23"
+      },
+      "seconds": 0.0969
+    },
+    {
+      "seed": 51969,
+      "expected": {
+        "pattern": "stable",
+        "plant": null,
+        "onset": null
+      },
+      "observed": {
+        "pattern": "stable",
+        "plant": null,
+        "onset": null
+      },
+      "seconds": 0.089
+    },
+    {
+      "seed": 51970,
+      "expected": {
+        "pattern": "packet_rejection",
+        "plant": "RIDGE",
+        "onset": "2026-06-24"
+      },
+      "observed": {
+        "pattern": "packet_rejection",
+        "plant": "RIDGE",
+        "onset": "2026-06-24"
+      },
+      "seconds": 0.1014
+    },
+    {
+      "seed": 51971,
+      "expected": {
+        "pattern": "low_sunlight",
+        "plant": "RIDGE",
+        "onset": "2026-06-24"
+      },
+      "observed": {
+        "pattern": "low_sunlight",
+        "plant": "RIDGE",
+        "onset": "2026-06-24"
+      },
+      "seconds": 0.1007
+    },
+    {
+      "seed": 51972,
+      "expected": {
+        "pattern": "export_limit",
+        "plant": "CEDAR",
+        "onset": "2026-06-24"
+      },
+      "observed": {
+        "pattern": "export_limit",
+        "plant": "CEDAR",
+        "onset": "2026-06-24"
+      },
+      "seconds": 0.1033
+    },
+    {
+      "seed": 51973,
+      "expected": {
+        "pattern": "unexplained",
+        "plant": "RIDGE",
+        "onset": "2026-06-23"
+      },
+      "observed": {
+        "pattern": "unexplained",
+        "plant": "RIDGE",
+        "onset": "2026-06-23"
+      },
+      "seconds": 0.0992
+    },
+    {
+      "seed": 51974,
+      "expected": {
+        "pattern": "stable",
+        "plant": null,
+        "onset": null
+      },
+      "observed": {
+        "pattern": "stable",
+        "plant": null,
+        "onset": null
+      },
+      "seconds": 0.0849
+    },
+    {
+      "seed": 51975,
+      "expected": {
+        "pattern": "packet_rejection",
+        "plant": "LYNX",
+        "onset": "2026-06-24"
+      },
+      "observed": {
+        "pattern": "packet_rejection",
+        "plant": "LYNX",
+        "onset": "2026-06-24"
+      },
+      "seconds": 0.0952
+    },
+    {
+      "seed": 51976,
+      "expected": {
+        "pattern": "low_sunlight",
+        "plant": "OPAL",
+        "onset": "2026-06-23"
+      },
+      "observed": {
+        "pattern": "low_sunlight",
+        "plant": "OPAL",
+        "onset": "2026-06-23"
+      },
+      "seconds": 0.1012
+    },
+    {
+      "seed": 51977,
+      "expected": {
+        "pattern": "export_limit",
+        "plant": "LYNX",
+        "onset": "2026-06-24"
+      },
+      "observed": {
+        "pattern": "export_limit",
+        "plant": "LYNX",
+        "onset": "2026-06-24"
+      },
+      "seconds": 0.0989
+    },
+    {
+      "seed": 51978,
+      "expected": {
+        "pattern": "unexplained",
+        "plant": "LYNX",
+        "onset": "2026-06-22"
+      },
+      "observed": {
+        "pattern": "unexplained",
+        "plant": "LYNX",
+        "onset": "2026-06-22"
+      },
+      "seconds": 0.1012
+    },
+    {
+      "seed": 51979,
+      "expected": {
+        "pattern": "stable",
+        "plant": null,
+        "onset": null
+      },
+      "observed": {
+        "pattern": "stable",
+        "plant": null,
+        "onset": null
+      },
+      "seconds": 0.0905
+    },
+    {
+      "seed": 51980,
+      "expected": {
+        "pattern": "packet_rejection",
+        "plant": "RIDGE",
+        "onset": "2026-06-24"
+      },
+      "observed": {
+        "pattern": "packet_rejection",
+        "plant": "RIDGE",
+        "onset": "2026-06-24"
+      },
+      "seconds": 0.0998
+    },
+    {
+      "seed": 51981,
+      "expected": {
+        "pattern": "low_sunlight",
+        "plant": "RIDGE",
+        "onset": "2026-06-22"
+      },
+      "observed": {
+        "pattern": "low_sunlight",
+        "plant": "RIDGE",
+        "onset": "2026-06-22"
+      },
+      "seconds": 0.1042
+    },
+    {
+      "seed": 51982,
+      "expected": {
+        "pattern": "export_limit",
+        "plant": "LYNX",
+        "onset": "2026-06-22"
+      },
+      "observed": {
+        "pattern": "export_limit",
+        "plant": "LYNX",
+        "onset": "2026-06-22"
+      },
+      "seconds": 0.1012
+    },
+    {
+      "seed": 51983,
+      "expected": {
+        "pattern": "unexplained",
+        "plant": "OPAL",
+        "onset": "2026-06-23"
+      },
+      "observed": {
+        "pattern": "unexplained",
+        "plant": "OPAL",
+        "onset": "2026-06-23"
+      },
+      "seconds": 0.097
+    },
+    {
+      "seed": 51984,
+      "expected": {
+        "pattern": "stable",
+        "plant": null,
+        "onset": null
+      },
+      "observed": {
+        "pattern": "stable",
+        "plant": null,
+        "onset": null
+      },
+      "seconds": 0.0879
+    },
+    {
+      "seed": 51985,
+      "expected": {
+        "pattern": "packet_rejection",
+        "plant": "RIDGE",
+        "onset": "2026-06-23"
+      },
+      "observed": {
+        "pattern": "packet_rejection",
+        "plant": "RIDGE",
+        "onset": "2026-06-23"
+      },
+      "seconds": 0.1001
+    },
+    {
+      "seed": 51986,
+      "expected": {
+        "pattern": "low_sunlight",
+        "plant": "LYNX",
+        "onset": "2026-06-24"
+      },
+      "observed": {
+        "pattern": "low_sunlight",
+        "plant": "LYNX",
+        "onset": "2026-06-24"
+      },
+      "seconds": 0.1017
+    },
+    {
+      "seed": 51987,
+      "expected": {
+        "pattern": "export_limit",
+        "plant": "LYNX",
+        "onset": "2026-06-24"
+      },
+      "observed": {
+        "pattern": "export_limit",
+        "plant": "LYNX",
+        "onset": "2026-06-24"
+      },
+      "seconds": 0.1008
+    },
+    {
+      "seed": 51988,
+      "expected": {
+        "pattern": "unexplained",
+        "plant": "LYNX",
+        "onset": "2026-06-22"
+      },
+      "observed": {
+        "pattern": "unexplained",
+        "plant": "LYNX",
+        "onset": "2026-06-22"
+      },
+      "seconds": 0.1018
+    },
+    {
+      "seed": 51989,
+      "expected": {
+        "pattern": "stable",
+        "plant": null,
+        "onset": null
+      },
+      "observed": {
+        "pattern": "stable",
+        "plant": null,
+        "onset": null
+      },
+      "seconds": 0.0898
+    },
+    {
+      "seed": 51990,
+      "expected": {
+        "pattern": "packet_rejection",
+        "plant": "OPAL",
+        "onset": "2026-06-24"
+      },
+      "observed": {
+        "pattern": "packet_rejection",
+        "plant": "OPAL",
+        "onset": "2026-06-24"
+      },
+      "seconds": 0.0999
+    },
+    {
+      "seed": 51991,
+      "expected": {
+        "pattern": "low_sunlight",
+        "plant": "CEDAR",
+        "onset": "2026-06-22"
+      },
+      "observed": {
+        "pattern": "low_sunlight",
+        "plant": "CEDAR",
+        "onset": "2026-06-22"
+      },
+      "seconds": 0.1006
+    },
+    {
+      "seed": 51992,
+      "expected": {
+        "pattern": "export_limit",
+        "plant": "OPAL",
+        "onset": "2026-06-23"
+      },
+      "observed": {
+        "pattern": "export_limit",
+        "plant": "OPAL",
+        "onset": "2026-06-23"
+      },
+      "seconds": 0.101
+    },
+    {
+      "seed": 51993,
+      "expected": {
+        "pattern": "unexplained",
+        "plant": "OPAL",
+        "onset": "2026-06-24"
+      },
+      "observed": {
+        "pattern": "unexplained",
+        "plant": "OPAL",
+        "onset": "2026-06-24"
+      },
+      "seconds": 0.1014
+    },
+    {
+      "seed": 51994,
+      "expected": {
+        "pattern": "stable",
+        "plant": null,
+        "onset": null
+      },
+      "observed": {
+        "pattern": "stable",
+        "plant": null,
+        "onset": null
+      },
+      "seconds": 0.0915
+    },
+    {
+      "seed": 51995,
+      "expected": {
+        "pattern": "packet_rejection",
+        "plant": "OPAL",
+        "onset": "2026-06-23"
+      },
+      "observed": {
+        "pattern": "packet_rejection",
+        "plant": "OPAL",
+        "onset": "2026-06-23"
+      },
+      "seconds": 0.1492
+    },
+    {
+      "seed": 51996,
+      "expected": {
+        "pattern": "low_sunlight",
+        "plant": "CEDAR",
+        "onset": "2026-06-24"
+      },
+      "observed": {
+        "pattern": "low_sunlight",
+        "plant": "CEDAR",
+        "onset": "2026-06-24"
+      },
+      "seconds": 0.1015
+    },
+    {
+      "seed": 51997,
+      "expected": {
+        "pattern": "export_limit",
+        "plant": "LYNX",
+        "onset": "2026-06-23"
+      },
+      "observed": {
+        "pattern": "export_limit",
+        "plant": "LYNX",
+        "onset": "2026-06-23"
+      },
+      "seconds": 0.1014
+    },
+    {
+      "seed": 51998,
+      "expected": {
+        "pattern": "unexplained",
+        "plant": "RIDGE",
+        "onset": "2026-06-22"
+      },
+      "observed": {
+        "pattern": "unexplained",
+        "plant": "RIDGE",
+        "onset": "2026-06-22"
+      },
+      "seconds": 0.0915
+    },
+    {
+      "seed": 51999,
+      "expected": {
+        "pattern": "stable",
+        "plant": null,
+        "onset": null
+      },
+      "observed": {
+        "pattern": "stable",
+        "plant": null,
+        "onset": null
+      },
+      "seconds": 0.0585
+    }
+  ]
+}

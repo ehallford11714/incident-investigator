@@ -1,0 +1,5 @@
+dspy==3.5.0
+httpx==0.29.0
+numpy==2.5.5
+psycopg[binary]==3.3.10
+scikit-learn==1.10.0

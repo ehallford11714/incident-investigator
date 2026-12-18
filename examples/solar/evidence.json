@@ -1,0 +1,580 @@
+{
+  "detail": {
+    "pattern": "packet_rejection",
+    "site": "RIDGE",
+    "onset": "2026-06-23",
+    "panels": {
+      "CEDAR": {
+        "start": "2026-06-15",
+        "split": "2026-06-22",
+        "end": "2026-06-28",
+        "before": {
+          "rows": 840,
+          "valid": 840,
+          "total": 55552.8144,
+          "average": 66.1343,
+          "active_days": 7
+        },
+        "after": {
+          "rows": 840,
+          "valid": 840,
+          "total": 55346.1932,
+          "average": 65.8883,
+          "active_days": 7
+        },
+        "change_pct": {
+          "rows": 0.0,
+          "total": -0.372,
+          "average": -0.372
+        },
+        "series": [
+          7971.3083,
+          7942.8127,
+          7983.1327,
+          7754.8336,
+          8066.3236,
+          7733.6437,
+          8100.7598,
+          7816.3136,
+          7885.8622,
+          7789.7614,
+          7827.3032,
+          7882.0854,
+          8185.7242,
+          7959.1432
+        ]
+      },
+      "LYNX": {
+        "start": "2026-06-15",
+        "split": "2026-06-22",
+        "end": "2026-06-28",
+        "before": {
+          "rows": 840,
+          "valid": 840,
+          "total": 55458.7752,
+          "average": 66.0224,
+          "active_days": 7
+        },
+        "after": {
+          "rows": 840,
+          "valid": 840,
+          "total": 55518.2313,
+          "average": 66.0931,
+          "active_days": 7
+        },
+        "change_pct": {
+          "rows": 0.0,
+          "total": 0.107,
+          "average": 0.107
+        },
+        "series": [
+          7890.7331,
+          7955.4016,
+          7807.2802,
+          7905.7424,
+          8013.8967,
+          8017.9015,
+          7867.8197,
+          7906.3537,
+          8071.1288,
+          7817.4785,
+          7857.3736,
+          8024.5819,
+          7942.451,
+          7898.8638
+        ]
+      },
+      "OPAL": {
+        "start": "2026-06-15",
+        "split": "2026-06-22",
+        "end": "2026-06-28",
+        "before": {
+          "rows": 840,
+          "valid": 840,
+          "total": 55103.1524,
+          "average": 65.599,
+          "active_days": 7
+        },
+        "after": {
+          "rows": 840,
+          "valid": 840,
+          "total": 56171.3185,
+          "average": 66.8706,
+          "active_days": 7
+        },
+        "change_pct": {
+          "rows": 0.0,
+          "total": 1.938,
+          "average": 1.938
+        },
+        "series": [
+          7859.0054,
+          7993.6698,
+          8025.6836,
+          7844.1767,
+          7887.7019,
+          7706.0623,
+          7786.8527,
+          8237.0881,
+          8041.5685,
+          7787.4508,
+          8128.4641,
+          7966.168,
+          7880.9259,
+          8129.6531
+        ]
+      },
+      "RIDGE": {
+        "start": "2026-06-15",
+        "split": "2026-06-22",
+        "end": "2026-06-28",
+        "before": {
+          "rows": 840,
+          "valid": 840,
+          "total": 55152.3901,
+          "average": 65.6576,
+          "active_days": 7
+        },
+        "after": {
+          "rows": 360,
+          "valid": 360,
+          "total": 23751.0391,
+          "average": 65.9751,
+          "active_days": 7
+        },
+        "change_pct": {
+          "rows": -57.143,
+          "total": -56.936,
+          "average": 0.484
+        },
+        "series": [
+          7928.6321,
+          7970.9084,
+          7826.3189,
+          7883.3879,
+          7829.8728,
+          7875.0162,
+          7838.2538,
+          7950.1261,
+          2663.1446,
+          2594.2988,
+          2649.8646,
+          2615.0262,
+          2665.9171,
+          2612.6617
+        ]
+      }
+    },
+    "checks": {
+      "weather.irradiance_wm2": {
+        "start": "2026-06-15",
+        "split": "2026-06-22",
+        "end": "2026-06-28",
+        "before": {
+          "rows": 70,
+          "valid": 70,
+          "total": 45945.59,
+          "average": 656.3656,
+          "active_days": 7
+        },
+        "after": {
+          "rows": 70,
+          "valid": 70,
+          "total": 46222.7,
+          "average": 660.3243,
+          "active_days": 7
+        },
+        "change_pct": {
+          "rows": 0.0,
+          "total": 0.603,
+          "average": 0.603
+        },
+        "series": [
+          6591.57,
+          6649.11,
+          6520.92,
+          6586.6,
+          6518.72,
+          6558.13,
+          6520.54,
+          6626.04,
+          6673.03,
+          6513.8,
+          6632.27,
+          6550.58,
+          6669.98,
+          6557.0
+        ]
+      },
+      "gateway.rejected_packets": {
+        "start": "2026-06-15",
+        "split": "2026-06-22",
+        "end": "2026-06-28",
+        "before": {
+          "rows": 70,
+          "valid": 70,
+          "total": 0.0,
+          "average": 0.0,
+          "active_days": 7
+        },
+        "after": {
+          "rows": 70,
+          "valid": 70,
+          "total": 480.0,
+          "average": 6.8571,
+          "active_days": 7
+        },
+        "change_pct": {
+          "rows": 0.0,
+          "total": null,
+          "average": null
+        },
+        "series": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          80.0,
+          80.0,
+          80.0,
+          80.0,
+          80.0,
+          80.0
+        ]
+      },
+      "gateway.expected_packets": {
+        "start": "2026-06-15",
+        "split": "2026-06-22",
+        "end": "2026-06-28",
+        "before": {
+          "rows": 70,
+          "valid": 70,
+          "total": 840.0,
+          "average": 12.0,
+          "active_days": 7
+        },
+        "after": {
+          "rows": 70,
+          "valid": 70,
+          "total": 840.0,
+          "average": 12.0,
+          "active_days": 7
+        },
+        "change_pct": {
+          "rows": 0.0,
+          "total": 0.0,
+          "average": 0.0
+        },
+        "series": [
+          120.0,
+          120.0,
+          120.0,
+          120.0,
+          120.0,
+          120.0,
+          120.0,
+          120.0,
+          120.0,
+          120.0,
+          120.0,
+          120.0,
+          120.0,
+          120.0
+        ]
+      },
+      "gateway.accepted_packets": {
+        "start": "2026-06-15",
+        "split": "2026-06-22",
+        "end": "2026-06-28",
+        "before": {
+          "rows": 70,
+          "valid": 70,
+          "total": 840.0,
+          "average": 12.0,
+          "active_days": 7
+        },
+        "after": {
+          "rows": 70,
+          "valid": 70,
+          "total": 360.0,
+          "average": 5.1429,
+          "active_days": 7
+        },
+        "change_pct": {
+          "rows": 0.0,
+          "total": -57.143,
+          "average": -57.143
+        },
+        "series": [
+          120.0,
+          120.0,
+          120.0,
+          120.0,
+          120.0,
+          120.0,
+          120.0,
+          120.0,
+          40.0,
+          40.0,
+          40.0,
+          40.0,
+          40.0,
+          40.0
+        ]
+      },
+      "dispatch.export_limit_pct": {
+        "start": "2026-06-15",
+        "split": "2026-06-22",
+        "end": "2026-06-28",
+        "before": {
+          "rows": 70,
+          "valid": 70,
+          "total": 7000.0,
+          "average": 100.0,
+          "active_days": 7
+        },
+        "after": {
+          "rows": 70,
+          "valid": 70,
+          "total": 7000.0,
+          "average": 100.0,
+          "active_days": 7
+        },
+        "change_pct": {
+          "rows": 0.0,
+          "total": 0.0,
+          "average": 0.0
+        },
+        "series": [
+          1000.0,
+          1000.0,
+          1000.0,
+          1000.0,
+          1000.0,
+          1000.0,
+          1000.0,
+          1000.0,
+          1000.0,
+          1000.0,
+          1000.0,
+          1000.0,
+          1000.0,
+          1000.0
+        ]
+      }
+    },
+    "releases": [
+      {
+        "day": "2026-06-19",
+        "plant": "CEDAR",
+        "build": 204
+      },
+      {
+        "day": "2026-06-23",
+        "plant": "RIDGE",
+        "build": 204
+      }
+    ],
+    "expected": 840.0,
+    "accepted": 360.0,
+    "rejected": 480.0,
+    "sunlight_pct": 0.603,
+    "limit_pct": 0.0
+  },
+  "version": 1,
+  "metric": "production.energy_kwh",
+  "peer": "gateway.expected_packets",
+  "finding": "packet_rejection",
+  "identification": "none",
+  "window_days": 7,
+  "primary": {
+    "start": "2026-06-15",
+    "split": "2026-06-22",
+    "end": "2026-06-28",
+    "before": {
+      "rows": 3360,
+      "valid": 3360,
+      "total": 221267.1321,
+      "average": 65.8533,
+      "active_days": 7
+    },
+    "after": {
+      "rows": 2880,
+      "valid": 2880,
+      "total": 190786.7821,
+      "average": 66.2454,
+      "active_days": 7
+    },
+    "change_pct": {
+      "rows": -14.286,
+      "total": -13.775,
+      "average": 0.595
+    },
+    "series": [
+      31649.6789,
+      31862.7925,
+      31642.4154,
+      31388.1406,
+      31797.795,
+      31332.6237,
+      31593.686,
+      31909.8815,
+      26661.7041,
+      25988.9895,
+      26463.0055,
+      26487.8615,
+      26675.0182,
+      26600.3218
+    ],
+    "invalid_dates": 0
+  },
+  "reference": {
+    "start": "2026-06-15",
+    "split": "2026-06-22",
+    "end": "2026-06-28",
+    "before": {
+      "rows": 280,
+      "valid": 280,
+      "total": 3360.0,
+      "average": 12.0,
+      "active_days": 7
+    },
+    "after": {
+      "rows": 280,
+      "valid": 280,
+      "total": 3360.0,
+      "average": 12.0,
+      "active_days": 7
+    },
+    "change_pct": {
+      "rows": 0.0,
+      "total": 0.0,
+      "average": 0.0
+    },
+    "series": [
+      480.0,
+      480.0,
+      480.0,
+      480.0,
+      480.0,
+      480.0,
+      480.0,
+      480.0,
+      480.0,
+      480.0,
+      480.0,
+      480.0,
+      480.0,
+      480.0
+    ],
+    "invalid_dates": 0
+  },
+  "contrast": {
+    "descriptive_did_points": -13.775363,
+    "pearson_r": null,
+    "identification": "none",
+    "baseline_index": 100,
+    "limitations": "Related series may share drivers. No assigned treatment or validated parallel trends."
+  },
+  "runbook": "solar.md",
+  "next_check": "Reconcile the rejected payloads with the meter buffer and replay a sample offline before recovering the gap.",
+  "review_question": "Do the gateway rejection logs for the RIDGE site show a corresponding increase in dropped packets during the period of reduced energy production?",
+  "queries": [
+    {
+      "metric": "production.energy_kwh",
+      "sql": "SELECT \"production\".\"observed_at\" AS \"event_time\", \"production\".\"energy_kwh\" AS \"amount\", \"production\".\"plant_code\" AS \"slice_key\" FROM \"production\" AS \"production\"  LIMIT 100001",
+      "sandbox": "passed",
+      "rows": 12960
+    },
+    {
+      "metric": "gateway.expected_packets",
+      "sql": "SELECT \"gateway\".\"received_at\" AS \"event_time\", \"gateway\".\"expected_packets\" AS \"amount\" FROM \"gateway\" AS \"gateway\"  LIMIT 100001",
+      "sandbox": "passed",
+      "rows": 1120
+    },
+    {
+      "metric": "weather.irradiance_wm2",
+      "sql": "SELECT \"weather\".\"measured_at\" AS \"event_time\", \"weather\".\"irradiance_wm2\" AS \"amount\", \"weather\".\"plant_code\" AS \"slice_key\" FROM \"weather\" AS \"weather\"  LIMIT 100001",
+      "sandbox": "passed",
+      "rows": 1120
+    },
+    {
+      "metric": "gateway.rejected_packets",
+      "sql": "SELECT \"gateway\".\"received_at\" AS \"event_time\", \"gateway\".\"rejected_packets\" AS \"amount\", \"gateway\".\"plant_code\" AS \"slice_key\" FROM \"gateway\" AS \"gateway\"  LIMIT 100001",
+      "sandbox": "passed",
+      "rows": 1120
+    },
+    {
+      "metric": "gateway.expected_packets",
+      "sql": "SELECT \"gateway\".\"received_at\" AS \"event_time\", \"gateway\".\"expected_packets\" AS \"amount\", \"gateway\".\"plant_code\" AS \"slice_key\" FROM \"gateway\" AS \"gateway\"  LIMIT 100001",
+      "sandbox": "passed",
+      "rows": 1120
+    },
+    {
+      "metric": "gateway.accepted_packets",
+      "sql": "SELECT \"gateway\".\"received_at\" AS \"event_time\", \"gateway\".\"accepted_packets\" AS \"amount\", \"gateway\".\"plant_code\" AS \"slice_key\" FROM \"gateway\" AS \"gateway\"  LIMIT 100001",
+      "sandbox": "passed",
+      "rows": 1120
+    },
+    {
+      "metric": "dispatch.export_limit_pct",
+      "sql": "SELECT \"dispatch\".\"effective_at\" AS \"event_time\", \"dispatch\".\"export_limit_pct\" AS \"amount\", \"dispatch\".\"plant_code\" AS \"slice_key\" FROM \"dispatch\" AS \"dispatch\"  LIMIT 100001",
+      "sandbox": "passed",
+      "rows": 1120
+    },
+    {
+      "metric": "rollout.parser_build",
+      "sql": "SELECT \"rollout\".\"deployed_at\" AS \"event_time\", \"rollout\".\"parser_build\" AS \"amount\", \"rollout\".\"plant_code\" AS \"slice_key\" FROM \"rollout\" AS \"rollout\"  LIMIT 100001",
+      "sandbox": "passed",
+      "rows": 6
+    }
+  ],
+  "planner": "qwen3.8:27b",
+  "model_calls": [
+    {
+      "input": 390,
+      "output": 15,
+      "seconds": 1.69
+    },
+    {
+      "input": 342,
+      "output": 25,
+      "seconds": 2.75
+    },
+    {
+      "input": 529,
+      "output": 46,
+      "seconds": 5.4
+    }
+  ],
+  "retrieval": {
+    "method": "TF-IDF + nomic-embed-text",
+    "candidates": [
+      "production.energy_kwh",
+      "production.rows",
+      "production.array_no",
+      "weather.irradiance_wm2",
+      "dispatch.export_limit_pct",
+      "rollout.parser_build",
+      "gateway.parser_build",
+      "weather.air_temp_c"
+    ],
+    "references": [
+      "weather.irradiance_wm2",
+      "gateway.expected_packets",
+      "gateway.accepted_packets",
+      "dispatch.export_limit_pct"
+    ],
+    "runbooks": [
+      "solar.md",
+      "dispatch.md",
+      "history.md"
+    ]
+  },
+  "notes": [],
+  "source": "synthetic"
+}
