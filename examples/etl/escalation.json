@@ -1,0 +1,55 @@
+{
+  "summary": "Dry run \u00b7 7 input records \u00b7 8 verified \u00b7 0 quarantined lines.",
+  "routes": [
+    {
+      "code": "dropped_rows",
+      "title": "Expected records absent from the destination",
+      "priority": "P1",
+      "owner": "Ingestion",
+      "status": "review",
+      "evidence": "Occurrences \u00b7 2.",
+      "action": "Compare extraction and load checkpoints. Replay only verified missing keys.",
+      "verify": "Confirm unique keys, full partition coverage and source-to-destination equality."
+    },
+    {
+      "code": "duplicate",
+      "title": "Repeated record with identical values",
+      "priority": "P2",
+      "owner": "Ingestion",
+      "status": "review",
+      "evidence": "Occurrences \u00b7 1. Example input lines \u00b7 7.",
+      "action": "Collapse identical retries by the full key and check retry idempotence.",
+      "verify": "Confirm unique keys, full partition coverage and source-to-destination equality."
+    },
+    {
+      "code": "null_value",
+      "title": "Required value is null or blank",
+      "priority": "P2",
+      "owner": "Data quality",
+      "status": "review",
+      "evidence": "Occurrences \u00b7 1. Fields \u00b7 kwh. Example input lines \u00b7 1.",
+      "action": "Recover the missing field from the source by key. Never substitute a measured zero.",
+      "verify": "Rerun the contract and verify all recovered fields against a trusted source."
+    },
+    {
+      "code": "schema_drift",
+      "title": "Columns differ from the contract",
+      "priority": "P2",
+      "owner": "Data quality",
+      "status": "review",
+      "evidence": "Occurrences \u00b7 1. Fields \u00b7 samples. Example input lines \u00b7 4.",
+      "action": "Compare the producer version and field mapping. Review any new columns before release.",
+      "verify": "Rerun the contract and verify all recovered fields against a trusted source."
+    },
+    {
+      "code": "type_mismatch",
+      "title": "Value violates its declared type",
+      "priority": "P2",
+      "owner": "Data quality",
+      "status": "review",
+      "evidence": "Occurrences \u00b7 2. Fields \u00b7 kwh, samples. Example input lines \u00b7 2, 3.",
+      "action": "Check the producer schema. Accept a lossless numeric conversion only when the source agrees.",
+      "verify": "Rerun the contract and verify all recovered fields against a trusted source."
+    }
+  ]
+}

@@ -16,7 +16,7 @@ PROBES = (
 )
 
 
-def drill(db, key, rows, end, days):
+def drill(db, key, rows, end, days, probes=None):
     """Choose the largest site loss and test explanations at that location."""
     start = end - timedelta(days=days - 1)
     sites = defaultdict(list)
@@ -49,7 +49,7 @@ def drill(db, key, rows, end, days):
     for k in PROBES:
         if k not in db.metrics or "plant_code" not in db.catalog[db.metrics[k].table]:
             continue
-        data = db.read(k, "plant_code")
+        data = probes[k] if probes is not None else db.read(k, "plant_code")
         if k.startswith("rollout."):
             for ts, build, plant in data:
                 if build is None or not re.fullmatch(

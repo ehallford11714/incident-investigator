@@ -1,0 +1,12 @@
+{
+  "key": [
+    "meter",
+    "at"
+  ],
+  "fields": {
+    "meter": "string",
+    "at": "timestamp",
+    "kwh": "number",
+    "samples": "integer"
+  }
+}

@@ -59,6 +59,15 @@ def page(r, headline):
     for i, q in enumerate(r["queries"], 1):
         trail += f"<details><summary>E{i} &nbsp; {h(q['metric'])} · {q['rows']:,} rows</summary><pre>{h(q['sql'])}</pre></details>"
     question = h(r.get("review_question") or "")
+    warning = (
+        "<aside>Data quality hold. Totals cover valid readings only.</aside>"
+        if r.get("quality_hold")
+        else ""
+    )
+    routes = "".join(
+        f"<p><strong>{h(item['priority'])} · {h(item['owner'])}</strong> · {h(item['title'])}</p><p>{h(item['evidence'])} {h(item['verify'])}</p>"
+        for item in r.get("escalations", [])
+    )
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Incident review · {h(r["metric"])}</title><style>
@@ -74,8 +83,9 @@ details{{border-top:1px solid #dae4ed;padding:12px 0}}summary{{cursor:pointer}}p
 aside{{background:#edf7f5;padding:1px 20px;margin:24px 0}}@media print{{main{{margin:0;padding:0}}body{{background:white}}}}
 </style></head><body><main><header><span>INCIDENT INVESTIGATOR</span><span>{tag} · {p["end"]}</span></header>
 <h1>{h(headline)}</h1><p>{h(r["metric"])} · {r["window_days"]}-day windows</p>
-<section>{stats}</section>{plot(p["series"])}
+{warning}<section>{stats}</section>{plot(p["series"])}
 <header><span>Previous · from {p["start"]}</span><span>Comparison · from {p["split"]}</span></header>
 {details}<aside><p><strong>Next check</strong> &nbsp;{h(r["next_check"])}</p><p>{question}</p></aside>
-<small>Descriptive investigation only. Unobserved dates count as zero. Verify causes independently.</small>
+<h2>Escalation review</h2>{routes}
+<small>Local draft. Unobserved dates count as zero activity. Verify causes independently.</small>
 <h2>Inspect the evidence</h2>{trail}<p><small>{h(r["planner"])} · {h(r["retrieval"]["method"])}</small></p></main></body></html>"""

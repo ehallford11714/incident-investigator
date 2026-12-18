@@ -5,68 +5,11 @@ import re
 from datetime import UTC, date, datetime, timedelta
 from pathlib import Path
 
-from .diagnosis import detail_lines, drill
+from .diagnosis import PROBES, detail_lines, drill
+from .escalation import FINDINGS, route, write_escalation
 from .metrics import classify, compare, contrast, daily
+from .quality import Quality
 from .retrieval import retrieve, runbooks
-
-FINDINGS = {
-    "packet_rejection": (
-        "Gateway rejections explain missing measurements",
-        "Reconcile the rejected payloads with the meter buffer and replay a sample offline before recovering the gap.",
-    ),
-    "low_sunlight": (
-        "Lower solar irradiance at the affected plant",
-        "Check an independent weather station and compare energy per unit of sunlight.",
-    ),
-    "export_limit": (
-        "Lower grid export limit at the affected plant",
-        "Confirm the dispatch order and its effective time with operations.",
-    ),
-    "unexplained": (
-        "Localized loss with insufficient supporting evidence",
-        "Request inverter fault logs and cross-check the revenue meter. Keep the incident open.",
-    ),
-    "coverage_gap": (
-        "Fewer child events per parent record",
-        "Compare collector counts with upstream activity. Missing events and a real behavior change can both produce this pattern.",
-    ),
-    "missing_values": (
-        "Incomplete measurement",
-        "Check null rates, schema changes and units before estimating impact.",
-    ),
-    "missing_window": (
-        "No observations in the comparison window",
-        "Verify the ingestion watermark and reporting calendar.",
-    ),
-    "insufficient_history": (
-        "Insufficient reference data",
-        "Check the selected date and collect more baseline history.",
-    ),
-    "value_drop": (
-        "Lower average per recorded event",
-        "Check measurement units and the mix of events.",
-    ),
-    "value_spike": (
-        "Higher average per recorded event",
-        "Check measurement units and unusual large events.",
-    ),
-    "volume_drop": (
-        "Fewer recorded events",
-        "Compare source counts with ingestion logs for the same dates.",
-    ),
-    "volume_spike": (
-        "More recorded events",
-        "Check retries, duplicates and upstream volume.",
-    ),
-    "mixed_change": (
-        "Combined change in total",
-        "Decompose the total by event count and value.",
-    ),
-    "stable": (
-        "No threshold crossed",
-        "Check the date range, metric definition and affected cohort.",
-    ),
-}
 
 
 def choose_id(proposal, allowed, trace):
@@ -123,11 +66,14 @@ def investigate(
     spatial = (
         metric == "production.energy_kwh" and "plant_code" in db.catalog[primary.table]
     )
-    raw = db.read(metric, "plant_code" if spatial else None)
-    points, invalid = daily(raw)
     end = end or datetime.now(UTC).date() - timedelta(days=1)
+    quality = Quality(end, days)
+    raw = quality.clean(
+        metric, db.read(metric, "plant_code" if spatial else None), spatial
+    )
+    points, _ = daily(raw)
     main = compare(points, end, days)
-    main["invalid_dates"] = invalid
+    main["invalid_dates"] = quality.issues["invalid_time", metric]
     # Parents of the event table are the natural volume references.
     nearby = [primary.via[1]] if primary.via else []
     nearby += sorted({c for a, b, c, d in db.links if a == primary.table})
@@ -170,11 +116,20 @@ def investigate(
             prompt += " " + step.query[:150]
         peer = choose_id(proposed, options, trace)
     other = stats = None
+    probes = {}
     linked = bool(primary.via and peer == primary.via[1] + ".rows")
     if peer:
-        peer_rows, peer_bad = daily(db.read(peer))
+        if (
+            spatial
+            and peer in PROBES
+            and "plant_code" in db.catalog[db.metrics[peer].table]
+        ):
+            probes[peer] = quality.clean(peer, db.read(peer, "plant_code"), True)
+            peer_rows, _ = daily(probes[peer])
+        else:
+            peer_rows, _ = daily(quality.clean(peer, db.read(peer)))
         other = compare(peer_rows, end, days)
-        other["invalid_dates"] = peer_bad
+        other["invalid_dates"] = quality.issues["invalid_time", peer]
         if (
             min(
                 main["before"]["active_days"],
@@ -186,11 +141,36 @@ def investigate(
         ):
             stats = contrast(main, other)
     finding = classify(main, other, linked)
-    detail = drill(db, metric, raw, end, days) if spatial else None
+    detail = None
+    if spatial:
+        for key in PROBES:
+            if (
+                key in probes
+                or key not in db.metrics
+                or "plant_code" not in db.catalog[db.metrics[key].table]
+            ):
+                continue
+            records = db.read(key, "plant_code")
+            probes[key] = quality.clean(key, records, True)
+        quality.packets(raw, probes)
+        if not quality.issues:
+            detail = drill(db, metric, raw, end, days, probes)
     if detail and finding not in ("insufficient_history", "missing_values"):
         finding = detail["pattern"]
-    if invalid:
-        finding = "missing_values"
+    drafts = quality.routes()
+    if drafts:
+        finding = drafts[0]["code"]
+        stats = None
+        trace.append(
+            "Data quality gate active. Totals cover valid readings only. Attribution is on hold."
+        )
+    else:
+        context = f"{metric} · {main['split']} through {main['end']} · {main['after']['valid']:,} valid readings."
+        if detail and detail.get("site"):
+            site = detail["site"]
+            loss = detail["panels"][site]["change_pct"]["total"]
+            context += f" {site} · {loss:+.1f}% vs baseline · first affected day {detail.get('onset') or 'undetermined'}."
+        drafts = [route(finding, context)]
     books = runbooks(folder)
     if not books:
         raise ValueError("Runbook directory has no readable Markdown guides.")
@@ -218,7 +198,9 @@ def investigate(
             trace.append("Excluded unverified model wording.")
     return {
         "detail": detail,
-        "version": 1,
+        "version": 2,
+        "escalations": drafts,
+        "quality_hold": bool(quality.issues),
         "metric": metric,
         "peer": peer,
         "finding": finding,
@@ -277,6 +259,12 @@ def markdown(r):
                 f"| E{i} · {key} | {field} | {fmt(item['before'][field])} | {fmt(item['after'][field])} | {change} |"
             )
     lines += detail_lines(r["detail"], r["queries"])
+    lines += ["", "## Escalation review", ""]
+    for item in r["escalations"]:
+        lines.append(
+            f"- **{item['priority']} · {item['owner']}** · {item['title']}. {item['evidence']}"
+        )
+    lines += ["", "[Actions and closure checks](escalation.md)"]
     lines.extend(["", "## Interpretation", "", r["next_check"]])
     if r["contrast"] and "descriptive_did_points" in r["contrast"]:
         c = r["contrast"]
@@ -323,6 +311,11 @@ def markdown(r):
 def write(report, path):
     path = Path(path)
     path.mkdir(parents=True, exist_ok=False)
+    write_escalation(
+        path,
+        report["escalations"],
+        f"{report['metric']} · {report['primary']['split']} through {report['primary']['end']}",
+    )
     (path / "report.md").write_text(markdown(report), encoding="utf8")
     (path / "evidence.json").write_text(
         json.dumps(report, indent=2, allow_nan=False) + "\n", encoding="utf8"

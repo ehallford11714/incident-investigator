@@ -1,0 +1,62 @@
+{
+  "status": "verified",
+  "source_rows": 8,
+  "input_rows": 7,
+  "verified_rows": 8,
+  "quarantine_lines": [],
+  "planned_repairs": {
+    "restore_field": 3,
+    "cast": 1,
+    "deduplicate": 1,
+    "replay": 2
+  },
+  "findings": [
+    {
+      "code": "dropped_rows",
+      "count": 2,
+      "fields": [],
+      "sample_lines": []
+    },
+    {
+      "code": "duplicate",
+      "count": 1,
+      "fields": [],
+      "sample_lines": [
+        7
+      ]
+    },
+    {
+      "code": "null_value",
+      "count": 1,
+      "fields": [
+        "kwh"
+      ],
+      "sample_lines": [
+        1
+      ]
+    },
+    {
+      "code": "schema_drift",
+      "count": 1,
+      "fields": [
+        "samples"
+      ],
+      "sample_lines": [
+        4
+      ]
+    },
+    {
+      "code": "type_mismatch",
+      "count": 2,
+      "fields": [
+        "kwh",
+        "samples"
+      ],
+      "sample_lines": [
+        2,
+        3
+      ]
+    }
+  ],
+  "staged": false
+}

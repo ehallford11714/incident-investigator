@@ -39,6 +39,17 @@ python -m investigator demo --embed
 
 Without `--embed`, the agent uses lexical retrieval. Use `--model` to select another local Ollama model that supports JSON responses. A failed model call stops the AI run. Use `--offline` to explicitly run the rules alone.
 
+## Recover an incomplete data load
+
+The sample pipeline contains a null, a type change, an unreadable value, a missing field, a duplicate and two dropped readings. Check the [ETL guide](ETL.md) and [escalation example](examples/etl/escalation.md).
+
+```powershell
+python -m investigator.etl --demo --out reports/check
+python -m investigator.etl --demo --stage --out reports/stage
+```
+
+The first command produces a recovery plan. The second writes a fresh staging copy after independent key and value reconciliation. Ambiguous records hold the batch. Each investigation also produces Markdown and JSON escalation drafts with an owner, severity, evidence and closure criteria.
+
 ## How the investigation works
 
 1. **Discover** available numeric measures, row counts, timestamps and single-column foreign keys. A table without its own timestamp can use one related parent clock. Review the chosen clock in the evidence.

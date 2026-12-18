@@ -17,6 +17,8 @@ __pycache__/
 *.eml
 !examples/alert.eml
 reports/
+staged.jsonl*
+*.partial
 local/
 .idea/
 .vscode/
